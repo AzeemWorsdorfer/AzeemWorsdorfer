@@ -31,6 +31,6 @@
 
 
 ### 📫 Connect With Me
-* 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://www.linkedin.com/in/muhammad-azeem-worsdorfer)
+* 💼 **LinkedIn:** [https://www.linkedin.com/in/muhammad-azeem-worsdorfer]
 * 📧 **Email:** mohazeem327@gmail.com
 * 💬 **Languages:** English (Native), German Strong Working Proficiency
