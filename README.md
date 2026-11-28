@@ -3,7 +3,6 @@
 ---
 
 ### 🚀 What I'm Up To
-* 🛠️ **Currently Learning:** `TypeScript` & `Go`
 * 💡 **Building:** AI-driven applications 
 * 📍 **Location:** Munich, Germany 
 
